@@ -1,0 +1,4 @@
+huggingface_hub>=0.23
+pyarrow>=14
+pillow>=10
+tqdm>=4.60

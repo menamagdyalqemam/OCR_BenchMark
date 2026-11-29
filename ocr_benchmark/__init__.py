@@ -1,0 +1,1 @@
+"""Arabic OCR benchmark toolkit."""
