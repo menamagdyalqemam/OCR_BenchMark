@@ -1,6 +1,5 @@
 # Downloaded benchmark data (rebuild with scripts/download_data.py).
 # Anchored to the repo root so it doesn't also hide the ocr_benchmark/data package.
-/data/
 
 # Python
 __pycache__/
@@ -14,3 +13,4 @@ venv/
 .idea/
 .DS_Store
 Thumbs.db
+/data
